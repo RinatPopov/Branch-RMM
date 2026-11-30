@@ -1,0 +1,22 @@
+{
+    "server_base_url": "http://127.0.0.1:8080",
+    "gateway_ip": "192.168.1.1",
+    "services": [
+        {
+            "name": "Корпоративная почта",
+            "url": "https://example.com"
+        },
+        {
+            "name": "Внутренний портал",
+            "url": "https://example.com"
+        },
+        {
+            "name": "Документооборот",
+            "url": "https://example.com"
+        },
+        {
+            "name": "Сервис расчетов",
+            "url": "https://example.com"
+        }
+    ]
+}
